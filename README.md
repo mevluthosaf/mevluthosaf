@@ -32,5 +32,6 @@ Computer Engineering student, embedded systems enthusiast, and versatile softwar
 
 ### 📫 Connect with Me
 
-- 💼 **LinkedIn:** [linkedin.com/in/Mevlüt-Hoşaf]([https://linkedin.com/in/Mevlüt-Hoşaf](https://www.linkedin.com/in/mevlüt-hoşaf-4b4028285?utm_source=share_via&utm_content=profile&utm_medium=member_android))
+- 💼 **LinkedIn:** [Mevlüt Hoşaf](https://www.linkedin.com/in/mevl%C3%BCt-ho%C5%9Faf-4b4028285/)
 - ✉️ **Email:** `mevluthosaf0@gmail.com`
+
