@@ -1,21 +1,21 @@
-# Merhaba, Ben Mevlüt 👋
+# Hi there, I'm Mevlüt 👋
 
-Bilgisayar Mühendisliği öğrencisi, gömülü sistemler meraklısı ve çok yönlü bir yazılım geliştiriciyim. Donanım ile yazılımın kesiştiği noktalarda çalışmayı, otonom sistemler üretmeyi ve modern web/mobil çözümleri geliştirmeyi seviyorum.
-
----
-
-### 🚀 Neler Yapıyorum?
-
-- 🤖 **Gömülü Sistemler & Robotik:** Arduino, Raspberry Pi ve mikrodenetleyiciler ile sensör entegrasyonları, otonom sistemler.
-- 💻 **Yazılım Geliştirme:** C, C++, C# ve Dart (Flutter) ile masaüstü, mobil ve arka uç uygulamaları.
-- 🌐 **Web Altyapısı & CMS:** WordPress ekosistemi, özel tema/eklenti optimizasyonları ve web platform yönetimi.
-- 📸 **Hobiler:** Sokak fotoğrafçılığı, yeni teknolojiler denemek ve açık kaynak projelere katkı sağlamak.
+Computer Engineering student, embedded systems enthusiast, and versatile software developer. I enjoy working at the intersection of hardware and software, building autonomous systems, and developing modern web and mobile solutions.
 
 ---
 
-### 🛠️ Teknolojiler ve Araçlar
+### 🚀 What I Do
 
-**Diller**
+- 🤖 **Embedded Systems & Robotics:** Sensor integration, autonomous systems with Arduino, Raspberry Pi, and microcontrollers.
+- 💻 **Software Development:** Desktop, mobile, and backend applications using C, C++, C#, Python, and Dart (Flutter).
+- 🌐 **Web Infrastructure & CMS:** WordPress ecosystem, custom theme/plugin optimizations, and web platform management.
+- 📸 **Interests:** Street photography, exploring new technologies, and contributing to open-source projects.
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+**Languages**
 
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
@@ -23,7 +23,7 @@ Bilgisayar Mühendisliği öğrencisi, gömülü sistemler meraklısı ve çok y
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
 
-**Donanım & Sistemler**
+**Hardware & Systems**
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51850?style=for-the-badge&logo=Raspberry-Pi&logoColor=white)
@@ -31,7 +31,7 @@ Bilgisayar Mühendisliği öğrencisi, gömülü sistemler meraklısı ve çok y
 
 ---
 
-### 📫 İletişim
+### 📫 Connect with Me
 
 - 💼 **LinkedIn:** [linkedin.com/in/Mevlüt-Hoşaf](https://linkedin.com/in/Mevlüt-Hoşaf)
-- ✉️ **E-posta:** `mevluthosaf0@gmail.com`
+- ✉️ **Email:** `mevluthosaf0@gmail.com`
