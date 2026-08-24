@@ -9,7 +9,6 @@ Computer Engineering student, embedded systems enthusiast, and versatile softwar
 - 🤖 **Embedded Systems & Robotics:** Sensor integration, autonomous systems with Arduino, Raspberry Pi, and microcontrollers.
 - 💻 **Software Development:** Desktop, mobile, and backend applications using C, C++, C#, Python, and Dart (Flutter).
 - 🌐 **Web Infrastructure & CMS:** WordPress ecosystem, custom theme/plugin optimizations, and web platform management.
-- 📸 **Interests:** Street photography, exploring new technologies, and contributing to open-source projects.
 
 ---
 
